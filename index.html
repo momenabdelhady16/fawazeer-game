@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1c1729" />
+    <title>فوازير — تحدي القعدة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header>
+        <a class="brand" href="./" aria-label="فوازير">
+          <span>فوازير</span>
+        </a>
+      </header>
+
+      <main id="root"></main>
+
+      <footer dir="ltr" lang="en">
+        <span>MADE FOR A LITTLE FRIENDLY CHAOS.</span>
+        <span>Play smart. Lose gracefully.</span>
+      </footer>
+    </div>
+
+    <div
+      id="sr-announcer"
+      class="sr-only"
+      aria-live="polite"
+      aria-atomic="true"
+    ></div>
+
+    <dialog
+      id="exit-dialog"
+      class="confirm-dialog"
+      aria-labelledby="exit-dialog-title"
+    >
+      <h2 id="exit-dialog-title" class="dialog-title">هتسيب الجولة في النص؟</h2>
+      <p class="dialog-copy">لو رجعت للرئيسية هتروح أسئلة الجولة الحالية.</p>
+      <div class="dialog-actions">
+        <button class="btn-submit" type="button" data-dialog-action="cancel">
+          كمل اللعب
+        </button>
+        <button class="btn-secondary" type="button" data-dialog-action="confirm">
+          ارجع للرئيسية
+        </button>
+      </div>
+    </dialog>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
