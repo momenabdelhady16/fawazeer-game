@@ -54,3 +54,4 @@ Played primarily on a mobile phone passed hand-to-hand in living rooms, cafés, 
 ## Accessibility & Inclusion
 
 Native RTL Arabic document structure (`lang="ar"`, `dir="rtl"`), mobile safe-area and single-viewport ergonomics for comfortable one-handed phone passing, keyboard focus outlines, and `prefers-reduced-motion` support. No separate external accessibility certification target has been formally specified yet.
+.
