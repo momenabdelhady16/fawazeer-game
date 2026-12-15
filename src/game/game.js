@@ -3,7 +3,6 @@ import * as view from "./templates.js";
 
 // ==========================================
 // ثوابت
-// ==========================================
 const STORAGE_KEY = "fawazeer_match_v2";
 
 const CATEGORY_MAP = {
